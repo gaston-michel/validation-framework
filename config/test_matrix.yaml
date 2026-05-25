@@ -1,0 +1,55 @@
+scenarios:
+  - id: "nominal"
+    name: "Nominal Condition"
+    description: "Ideal channel conditions with high SNR, infinite bandwidth, and no timing jitter."
+    signal_length: 5000
+    samples_per_symbol: 16
+    baud_rate: 1.0e9          # 1 Gbps
+    rise_fall_ratio: 0.1      # 10% of Unit Interval (UI) rise/fall time
+    snr_db: 40.0              # Minimal noise
+    cutoff_freq_ratio: null   # Unlimited channel bandwidth
+    jitter_rms_ui: 0.0        # No timing jitter
+
+  - id: "isi_stressed"
+    name: "Channel Attenuation (ISI)"
+    description: "Stressed channel bandwidth limiting high-frequency components, simulating Inter-Symbol Interference."
+    signal_length: 5000
+    samples_per_symbol: 16
+    baud_rate: 1.0e9
+    rise_fall_ratio: 0.1
+    snr_db: 40.0
+    cutoff_freq_ratio: 0.6    # Cutoff at 0.5x Baud rate (Nyquist)
+    jitter_rms_ui: 0.0
+
+  - id: "noise_stressed"
+    name: "High Noise (AWGN Stressed)"
+    description: "Stressed channel with high additive white Gaussian noise resulting in a low signal-to-noise ratio."
+    signal_length: 5000
+    samples_per_symbol: 16
+    baud_rate: 1.0e9
+    rise_fall_ratio: 0.1
+    snr_db: 12.0              # Significant noise
+    cutoff_freq_ratio: null
+    jitter_rms_ui: 0.0
+
+  - id: "jitter_stressed"
+    name: "Timing Jitter Stressed"
+    description: "Stressed receiver clock recovery with significant random clock timing jitter."
+    signal_length: 5000
+    samples_per_symbol: 16
+    baud_rate: 1.0e9
+    rise_fall_ratio: 0.1
+    snr_db: 40.0
+    cutoff_freq_ratio: null
+    jitter_rms_ui: 0.15       # 15% UI timing jitter
+
+  - id: "worst_case_corner"
+    name: "Worst-Case Corner"
+    description: "Extreme stress condition combining channel bandwidth limitation, high noise, and heavy timing jitter."
+    signal_length: 5000
+    samples_per_symbol: 16
+    baud_rate: 1.0e9
+    rise_fall_ratio: 0.1
+    snr_db: 12.0
+    cutoff_freq_ratio: 0.5
+    jitter_rms_ui: 0.15

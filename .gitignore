@@ -1,10 +1,5 @@
 /.pytest_cache
 /.venv
-/config
-/docs
-/requirements.txt
 /results
-/run_validation.py
-/src
-/tests
-/validation_framework_plan_markdown.md
+**/__pycache__/
+*.pyc

@@ -1,0 +1,16 @@
+thresholds:
+  ber:
+    max_value: 0.0001
+    description: "Maximum allowable Bit Error Rate."
+
+  eye_height:
+    min_value: 0.35
+    description: "Minimum allowable Eye Height in Volts (relative to a nominal 1.0 V swing)."
+
+  eye_width:
+    min_value: 0.50
+    description: "Minimum allowable Eye Width in Unit Intervals (UI)."
+
+  jitter_rms:
+    max_value: 0.08
+    description: "Maximum allowable Clock Jitter RMS in Unit Intervals (UI)."
