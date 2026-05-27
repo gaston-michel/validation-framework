@@ -1,8 +1,10 @@
 # Digital Communication Link Validation Framework
 
-A high-fidelity, software-only Python validation framework that simulates a high-speed digital communication link (NRZ/PAM-2) and characterizes its behavior under configurable physical channel impairments. 
+This project was developed as a hands-on learning exercise to explore and reinforce key concepts in high-speed digital communications and signal integrity.
 
-Designed for **Design Validation Testing (DVT) and Signal Integrity (SI) Engineer** roles, this framework implements physical measurement models, clock-data recovery loops, and threshold-based verification rules, compiling comprehensive engineering summary reports and oscilloscope-style eye diagrams.
+It is a software-only Python framework that simulates a high-speed NRZ (PAM-2) communication link and characterizes its behavior under configurable physical channel impairments.
+
+Through this implementation, core topics such as PRBS generation, channel-induced ISI, noise and jitter modeling, clock-data recovery (CDR), and signal integrity metrics are studied in a practical and system-level context, with results visualized via automated reports and oscilloscope-style eye diagrams.
 
 ---
 
